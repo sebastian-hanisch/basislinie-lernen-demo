@@ -144,7 +144,7 @@ Zusätzlich zu den Punkten oben, aus dieser Messung:
 
 ## Tests
 
-323 Tests in 24 Dateien (ein Prozess, ohne xdist, rund 117 Sekunden auf dem Entwicklungsrechner; Messung dieser README). Zusammensetzung:
+328 Tests in 24 Dateien (ein Prozess, ohne xdist, rund 117 Sekunden auf dem Entwicklungsrechner; Messung dieser README). Zusammensetzung:
 
 * **Kopier-Tests** (`test_copies.py`): jede Kopie aus `zeigernetz-demo` gleicht ihrer Quelle bis auf das Präfix, `bsl_rng.py` der Vorlage; **Zufall** (`test_rng.py`): vektorisierte Ziehung bitgleich zum skalaren Strom.
 * **Kern in kleinen Einheiten:** Referenzwerte an der Handrechnung (`test_baseline.py`, t-Regel gegen scipy in 200 Fällen), Trainingsschleife mit Zählern gegen die Formeln und Zweig-Test je Form (`test_learn.py`), Trainingsposten (`test_posten.py`), exakter Schritt an vier Orten in Brüchen und Gleitkomma (`test_tabular.py`), Rangtests gegen scipy (`test_ranktest.py`), Streuung am Netz (`test_estimator.py`).

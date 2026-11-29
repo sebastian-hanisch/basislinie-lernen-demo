@@ -19,6 +19,11 @@ import time
 import numpy as np
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
+import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import bsl_constants as C
 import bsl_estimator as E1
 import bsl_evaluation as V
@@ -36,11 +41,10 @@ import bsl_tabular as TB
 import bsl_texts as TX
 import bsl_train as T
 import bsl_visualization as VIS
-import modul_frisch
 from bsl_rngvec import UStream
 from bsl_scenario import derive
 
-modul_frisch.aktualisieren(__file__)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 st.set_page_config(page_title="Welcher Referenzwert lässt ein Netz Touren lernen? – Sebastian Hanisch", layout="wide")
 
